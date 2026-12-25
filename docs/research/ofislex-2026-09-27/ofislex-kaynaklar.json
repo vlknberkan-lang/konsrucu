@@ -1,0 +1,124 @@
+{
+  "date": "2026-09-27",
+  "method": "Public first-party website review; no login, product test, security audit, or verified customer metrics.",
+  "status": "All product capabilities and performance figures below are vendor claims.",
+  "records": [
+    {
+      "id": "O01",
+      "url": "https://www.ofislex.com/",
+      "quote": "Üye Olmadan Şimdi Deneyin — 3 Soru Ücretsiz",
+      "claim": "Üç soruluk asistan denemesi ve ürün denemesine yönlendirme.",
+      "inference": "Asistan demosu, ana ürüne müşteri adayı kazandırmak için kullanılıyor."
+    },
+    {
+      "id": "O02",
+      "url": "https://www.ofislex.com/fiyatlandirma",
+      "quote": "Fiyatlara KDV dahil değildir.",
+      "claim": "Aylık paketler 1.290 / 2.490 / 4.900 / 9.900 TL; kullanıcı ve kullanım kotası değişiyor.",
+      "inference": "Aynı portföy için toplam kullanım ve ek hak maliyeti kıyaslanmalı."
+    },
+    {
+      "id": "O03",
+      "url": "https://www.ofislex.com/ozellikler",
+      "quote": "Aşama geçişinde otomatik görev oluşumu",
+      "claim": "Genel büro yönetimi ile icra operasyonu birlikte sunuluyor.",
+      "inference": "Konsrucu'nun rekabeti yalnız sohbet ekranıyla sınırlı değil."
+    },
+    {
+      "id": "O04",
+      "url": "https://www.ofislex.com/kullanim-kilavuzu.html",
+      "quote": "Yalnız taslak hazırlar ve onayınıza sunar.",
+      "claim": "Robolex görev teslimi avukat onayına sunuluyor; harcama tavanı ve sunucu kuyruğu anlatılıyor.",
+      "inference": "Dosya üzerinde çalışan, onaya tabi yardımcı modeli örnek alınabilir."
+    },
+    {
+      "id": "O05",
+      "url": "https://www.ofislex.com/blog/uyap-dosya-aktarma-rehberi",
+      "quote": "sistem sizin adınıza şifre veya e-imza kullanmaz",
+      "claim": "Aktarım kullanıcının kendi portal oturumu ve tarayıcı eklentisine dayanıyor.",
+      "inference": "Resmi sürekli API erişimi varmış gibi değerlendirilmemeli."
+    },
+    {
+      "id": "O06",
+      "url": "https://www.ofislex.com/sss",
+      "quote": "Bu rakamlar mahkeme kararı değil, aranabilir kayıt sayısını ifade eder",
+      "claim": "Korpus toplamı farklı türde kayıtların sayısı; müvekkil portalı da açıklanıyor.",
+      "inference": "Kayıt büyüklüğü kalite veya müşteri sayısı yerine kullanılamaz."
+    },
+    {
+      "id": "O07",
+      "url": "https://www.ofislex.com/yapay-zeka-seffaflik",
+      "quote": "Hizmet seviyesi taahhüdümüz (SLA) yoktur.",
+      "claim": "29 Ağustos 2026 tarihli ölçümde güvenlik, ihracat, kaynak kalitesi ve günlükleme sınırlamaları açıklanıyor.",
+      "inference": "Tarihli belge güncel demo ile teyit edilmeli; kılavuzda veri indirme sekmesi anlatımıyla çelişki var."
+    },
+    {
+      "id": "O08",
+      "url": "https://www.ofislex.com/alt-isleyenler",
+      "quote": "Belgenin görüntüsünün kendisi — müvekkile ait bir evrak olabilir",
+      "claim": "OCR sırasında belge görüntüsü dış sağlayıcıya gidebiliyor; işleme/saklama yerleri ayrı.",
+      "inference": "Barındırma ülkesini tek veri güvenliği ölçütü yapmak yanlış olur."
+    },
+    {
+      "id": "O09",
+      "url": "https://www.ofislex.com/blog",
+      "quote": "Avukatlar için Rehberler",
+      "claim": "Pratik UYAP, süre, program seçimi ve YZ içerikleri listeleniyor.",
+      "inference": "Arama niyetinden ürün denemesine giden içerik yapısı gözleniyor; trafik bilinmiyor."
+    },
+    {
+      "id": "O10",
+      "url": "https://www.ofislex.com/videolar",
+      "quote": "Video eğitimleri hazırlanınca burada yayınlanacak.",
+      "claim": "Başlangıç videoları mevcut; YZ eğitimlerinin bir kısmı metin olarak sunuluyor.",
+      "inference": "Her ilan edilen eğitim başlığı tamamlanmış video kabul edilmemeli."
+    },
+    {
+      "id": "O11",
+      "url": "https://www.ofislex.com/yardim",
+      "quote": "yönetici paneli içinden Destek & Talep",
+      "claim": "Ürün içi talep ve dışarıdan rehber kanalları anlatılıyor.",
+      "inference": "Destek deneyimi, yazılım işlevi kadar ürünleştirme kapsamına girmeli."
+    },
+    {
+      "id": "O12",
+      "url": "https://www.ofislex.com/ortaklik",
+      "quote": "OFİSLEX'i tanıtın, %15'e varan ömür boyu komisyon kazanın",
+      "claim": "Kademeli komisyon ve 30 günlük ilişkilendirme var.",
+      "inference": "Satış ortaklığı ayrı maliyetli dağıtım kanalıdır; organik trafikle karıştırılmamalı."
+    },
+    {
+      "id": "O13",
+      "url": "https://www.ofislex.com/blog/hukuk-yapay-zekasi-sinavi-7-model-30-soru",
+      "quote": "en iyi model 10 üzerinden 6,4 aldı",
+      "claim": "30 soru ve otomatik hakemle üretici değerlendirmesi açıklanıyor.",
+      "inference": "Bağımsız doğruluk testi olarak kullanılamaz; şeffaflık içeriği örneğidir."
+    },
+    {
+      "id": "O14",
+      "url": "https://www.ofislex.com/referanslar",
+      "quote": "En İyi Referans, Kendi Deneyiminizdir",
+      "claim": "İncelenen referanslar sayfası ürün yeteneklerini anlatıyor.",
+      "inference": "Kamuya açık müşteri/vaka kanıtı doğrulanamadı; müşteri olmadığı çıkarılamaz."
+    },
+    {
+      "id": "O15",
+      "url": "https://www.ofislex.com/hakkimizda",
+      "quote": "büronun tamamını tek bir yerde toplar",
+      "claim": "Genel hukuk bürosu operasyonuna hitap eden konumlandırma.",
+      "inference": "Konsrucu için sigorta rücu uzmanlaşması daha dar bir başlangıç farklılaşması olabilir."
+    }
+  ],
+  "unknowns": [
+    "Active paid customers",
+    "Revenue",
+    "Churn",
+    "Organic traffic and keyword volume",
+    "Conversion and CAC",
+    "Actual operational reliability",
+    "Chrome extension store ID and permissions",
+    "Current full export coverage",
+    "Independent security certification"
+  ],
+  "source_limits": "Each cited page returned a 200-word summarization budget. This evidence uses one quote shorter than 25 words per page. Keep subsequent synthesis concise; do not repeat the whole dossier verbatim."
+}
