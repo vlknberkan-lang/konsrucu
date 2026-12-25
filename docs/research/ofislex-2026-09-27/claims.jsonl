@@ -1,0 +1,29 @@
+{"claim_id": "C01", "claim": "Üç soruluk asistan denemesi ve ürün denemesine yönlendirme.", "source_ids": ["S01"], "support_status": "vendor_claim", "independent_validation": false}
+{"claim_id": "C02", "claim": "Aylık paketler 1.290 / 2.490 / 4.900 / 9.900 TL; kullanıcı ve kullanım kotası değişiyor.", "source_ids": ["S02"], "support_status": "vendor_claim", "independent_validation": false}
+{"claim_id": "C03", "claim": "Genel büro yönetimi ile icra operasyonu birlikte sunuluyor.", "source_ids": ["S03"], "support_status": "vendor_claim", "independent_validation": false}
+{"claim_id": "C04", "claim": "Korpus toplamı farklı türde kayıtların sayısı; müvekkil portalı da açıklanıyor.", "source_ids": ["S04"], "support_status": "vendor_claim", "independent_validation": false}
+{"claim_id": "C05", "claim": "Robolex görev teslimi avukat onayına sunuluyor; harcama tavanı ve sunucu kuyruğu anlatılıyor.", "source_ids": ["S05"], "support_status": "vendor_claim", "independent_validation": false}
+{"claim_id": "C06", "claim": "Aktarım kullanıcının kendi portal oturumu ve tarayıcı eklentisine dayanıyor.", "source_ids": ["S06"], "support_status": "vendor_claim", "independent_validation": false}
+{"claim_id": "C07", "claim": "29 Ağustos 2026 tarihli ölçümde güvenlik, ihracat, kaynak kalitesi ve günlükleme sınırlamaları açıklanıyor.", "source_ids": ["S07"], "support_status": "vendor_claim", "independent_validation": false}
+{"claim_id": "C08", "claim": "Pratik UYAP, süre, program seçimi ve YZ içerikleri listeleniyor.", "source_ids": ["S08"], "support_status": "vendor_claim", "independent_validation": false}
+{"claim_id": "C09", "claim": "Ürün içi talep ve dışarıdan rehber kanalları anlatılıyor.", "source_ids": ["S09"], "support_status": "vendor_claim", "independent_validation": false}
+{"claim_id": "C10", "claim": "Kademeli komisyon ve 30 günlük ilişkilendirme var.", "source_ids": ["S10"], "support_status": "vendor_claim", "independent_validation": false}
+{"claim_id": "C11", "claim": "30 soru ve otomatik hakemle üretici değerlendirmesi açıklanıyor.", "source_ids": ["S11"], "support_status": "vendor_claim", "independent_validation": false}
+{"claim_id": "C12", "claim": "İncelenen referanslar sayfası ürün yeteneklerini anlatıyor.", "source_ids": ["S12"], "support_status": "vendor_claim", "independent_validation": false}
+{"claim_id": "C13", "claim": "Tablo TOPLAM satırı; 31.12.2025 kayıtlı avukat sayısı.", "source_ids": ["S13"], "support_status": "official_statement", "independent_validation": null}
+{"claim_id": "C14", "claim": "Resmi alan adına ait indekslenmiş modül menüsü; canlı özellik doğrulanmadı.", "source_ids": ["S14"], "support_status": "vendor_claim", "independent_validation": false}
+{"claim_id": "C15", "claim": "Tanıtım; eski fiyat rakamı kullanılmadı.", "source_ids": ["S15"], "support_status": "vendor_claim", "independent_validation": false}
+{"claim_id": "C16", "claim": "Resmi e-imza duyurusu, devreye alınma tarihi.", "source_ids": ["S16"], "support_status": "official_statement", "independent_validation": null}
+{"claim_id": "C17", "claim": "Yurt dışına aktarım düzenlemeleri, standart sözleşme ve bağlayıcı şirket kuralları.", "source_ids": ["S17"], "support_status": "official_statement", "independent_validation": null}
+{"claim_id": "C18", "claim": "TBB tavsiye rehberi duyurusu; taslak ve özetlerde insan denetimi.", "source_ids": ["S18"], "support_status": "official_statement", "independent_validation": null}
+{"claim_id": "C19", "claim": "Helpful content, people-first soruları.", "source_ids": ["S19"], "support_status": "official_statement", "independent_validation": null}
+{"claim_id": "C20", "claim": "Fiyat sayfası Solo; diğer planlar 15.000 ve 23.000 TL.", "source_ids": ["S20"], "support_status": "vendor_claim", "independent_validation": false}
+{"claim_id": "C21", "claim": "Üretken AI ile ölçekli içerik spam riski.", "source_ids": ["S21"], "support_status": "official_statement", "independent_validation": null}
+{"claim_id": "K01", "claim": "Büro/müvekkil ayrımı gerekli; mevcut tenant anlamları çakışıyor.", "source_ids": ["local:schema.prisma", "local:app/kayit/actions.ts"], "support_status": "static_code_observation", "locator": "konsrucu-teknik-inceleme.md bulgu 1-3"}
+{"claim_id": "K02", "claim": "UYAP evrak isteği ilk sayfaya sınırlı.", "source_ids": ["local:extension/content.js:588"], "support_status": "static_code_observation"}
+{"claim_id": "K03", "claim": "Hugo action indirme değil çekildi işaretlemesi.", "source_ids": ["local:app/(app)/atanan-dosyalar/actions.ts"], "support_status": "static_code_observation"}
+{"claim_id": "K04", "claim": "AI özellikleri kodda var; canlı açık oldukları doğrulanmadı.", "source_ids": ["local:lib/ai/bayrak.ts", "local:lib/konsrucu/dilekce-v2/bayrak.ts"], "support_status": "static_code_observation"}
+{"claim_id": "K05", "claim": "Mevcut fiyat 2250/5500 TL; havale ve elle aktivasyon.", "source_ids": ["local:app/(app)/abonelik/page.tsx"], "support_status": "static_code_observation"}
+{"claim_id": "A01", "claim": "Odaklı sürüm 24-36 kişi-hafta / 10-16 takvim haftası.", "support_status": "planning_assumption_not_fact"}
+{"claim_id": "A02", "claim": "3.990 gelir, 900 değişken maliyet, 140.000 sabit gider ile başabaş 46 büro.", "support_status": "computed_from_assumptions", "formula": "ceil(140000/(3990-900))"}
+{"claim_id": "A03", "claim": "Beş ücretli pilot ve dört düzenli kullanıcı 90 günlük karar hedefidir.", "support_status": "proposed_target_not_forecast"}
